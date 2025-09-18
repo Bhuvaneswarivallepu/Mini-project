@@ -1,0 +1,96 @@
+#Hotel memucard for user input
+print("Welcome to the ABC Resturant")
+print("Here is our Menu Details")
+print("1.Tiffins")
+print("2.Lunch items")
+print("3.Juice items")
+print("4.Snacks")      
+choice=input("Enter you Choice:")
+if (choice=="Tiffin"):
+    print("A.Dosa")
+    print("B.Idly")
+    item=input("Enter your Favourite Food:")
+    Qun=int(input("Enter the Qunanity of Good:"))
+    if(item=="Dosa"):
+        print("Thank you for choosing Dosa!")
+        price=30*Qun
+        print("Enjoy Your Breakfast and the Totalprice is:",price)
+        print("Thank you for visiting our resturant")
+    elif(item=="Idly"):
+        print("Thank you for Choosing Idly!")
+        price=40*Qun
+        print("Enjoy your Breakfast and the Totalprice is:",price)
+        print("Thank you for visiting our resturant")
+    else:
+        print("Sorry Sir/Madam your item not avaliable")
+        print("Order another item")
+elif(choice=="Lunch items"):
+    print("Here is the Tastey lunch items")
+    print("A.Biryani")
+    print("B.Fry Biryani")
+    item=input("Enter your Favourite Food:")
+    Qun=int(input("Enter the Qunanity of Good:"))
+    if(item=="Biryani"):
+        print("Thank you for choosing Biryani")
+        price=100*Qun
+        print("Enjoy Your LUNCH and the Totalprice is:",price)
+        print("Thank you for visiting our resturant")
+    elif(item=="Fry Biryani"):
+        print("Thank you for Choosing Fry Biryani")
+        price=150*Qun
+        print("Enjoy your LUNCH and the Totalprice is:",price)
+        print("Thank you for visiting our resturant")
+    else:
+        print("Sorry Sir your item not avaliable")
+        print("Order another item")
+elif(choice=="Juice items"):
+    print("Here are our refreshing Juice Options:")
+    print("A.Mango juice")
+    print("B.Banana juice")
+    item=input("Enter your Favourite juice:")
+    Qun=int(input("Enter the Qunanity of jucies:"))
+    if(item=="Mango Juice"):
+        print("Thank you for choosing Mango jucie")
+        price=50*Qun
+        print("Enjoy Your Mango Jucie and the Totalprice is:",price)
+        print("Thank you for visiting our resturant")
+    elif(item=="Banana juice"):
+        print("Thank you for Choosing Banana jucie")
+        price=100*Qun
+        print("Enjoy your Bananajucie and the Totalprice is:",price)
+        print("Thank you for visiting our resturant")
+    else:
+        print("Sorry Sir your item not avaliable")
+        print("Order another item")        
+elif(choice=="Snacks"):
+    print("Feeling hungry?Try Our Snacks:")
+    print("A.Samosa")
+    print("B.Kurkure")
+    item=input("Enter your Favourite Snacks:")
+    Qun=int(input("Enter the Qunanity of Snacks:"))
+    if(item=="Samosa"):
+        print("Thank you for choosing Samosa")
+        price=30*Qun
+        print("Enjoy Your Snacks and the Totalprice is:",price)
+        print("Thank you for visiting our resturant")
+    elif(item=="Kurkure"):
+        print("Thank you for Choosing Kurkure")
+        price=100*Qun
+        print("Enjoy your Snacks and the Totalprice is:",price)
+        print("Thank you for visiting our resturant")
+    else:
+        print("Sorry Sir your item not avaliable")
+        print("Order another item")  
+else:
+    print("Exit")
+                
+        
+    
+
+    
+          
+    
+        
+        
+    
+
